@@ -6,8 +6,8 @@ using namespace std;
 string solution(vector<string> arr) {
     string answer = "";
 
-    for(auto c : arr){
-        answer += c;
+    for(const auto & s : arr){
+        answer += s;
     }
     return answer;
 }
